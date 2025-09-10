@@ -1,0 +1,11 @@
+[package]
+name = "amadeus-wasm-abi"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+contract = []
+
+[dependencies]
+amadeus-types = { path = "../amadeus-types", features = ["contract"] }

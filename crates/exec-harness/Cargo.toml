@@ -1,0 +1,15 @@
+[package]
+name = "exec-harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+amadeus-exec = { path = "../amadeus-exec" }
+amadeus-wasm-executor = { path = "../amadeus-wasm-executor" }
+amadeus-types = { path = "../amadeus-types" }
+rocksv10 = { path = "../rocksv10" }
+blake3 = "1"
+
+[features]
+default = ["with-wasmer-metering"]
+with-wasmer-metering = ["amadeus-wasm-executor/with-wasmer-metering"]

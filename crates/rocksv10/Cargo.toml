@@ -1,0 +1,11 @@
+[package]
+name = "rocksv10"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = []
+
+[dependencies]
+amadeus-types = { path = "../amadeus-types" }
+

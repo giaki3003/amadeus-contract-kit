@@ -1,0 +1,15 @@
+[package]
+name = "amadeus-exec"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+amadeus-types = { path = "../amadeus-types" }
+amadeus-wasm-executor = { path = "../amadeus-wasm-executor" }
+rocksv10 = { path = "../rocksv10" }
+amadeus-bic = { path = "../amadeus-bic" }
+blake3 = "1"
+
+[dev-dependencies]
+rand = "0.8"
+amadeus-wasm-abi = { path = "../amadeus-wasm-abi" }

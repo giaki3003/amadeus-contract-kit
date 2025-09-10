@@ -1,0 +1,16 @@
+[package]
+name = "amadeus-wasm-executor"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+default = ["with-wasmer-metering"]
+with-wasmer-metering = ["wasmer", "wasmer-compiler-cranelift", "wasmer-middlewares"]
+
+[dependencies]
+amadeus-types = { path = "../amadeus-types" }
+rocksv10 = { path = "../rocksv10" }
+amadeus-wasm-abi = { path = "../amadeus-wasm-abi" }
+wasmer = { version = "=6.1.0-rc.3", optional = true }
+wasmer-compiler-cranelift = { version = "=6.1.0-rc.3", optional = true }
+wasmer-middlewares = { version = "=6.1.0-rc.3", optional = true }

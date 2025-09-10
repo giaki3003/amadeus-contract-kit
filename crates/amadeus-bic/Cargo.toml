@@ -1,0 +1,9 @@
+[package]
+name = "amadeus-bic"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+amadeus-types = { path = "../amadeus-types" }
+rocksv10 = { path = "../rocksv10" }
+
