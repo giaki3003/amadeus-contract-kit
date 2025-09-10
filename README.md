@@ -1,0 +1,1 @@
+# amadeus-contract-kit
